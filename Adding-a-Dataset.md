@@ -63,17 +63,16 @@ Each sequence folder contains a list of alphabetically ordered image files and t
 The ground truth file format could have one of two possible formats like in the VOT Challenges datasets. 
 
 1.  The compressed archive contains directories of images for each sequence and per frame annotations of the axis-aligned bounding box marking the object. The annotations are stored in a text file with the format:
->> x, y, width, height
-
+>> x, y, width, height   
 where x and y are the pixel coordinates of the top left corner of the bounding box marking the object.
 
 2. The compressed archive contains directories of images for each sequence and per frame annotations of the rotated bounding box marking the object. The annotations are stored in a text file with the format:
->> x1, y1, x2, y2, x3, y3, x4, y4
-
-where Xi and Yi are the coordinates of corner i of the bounding box in frame N.
+>> x1, y1, x2, y2, x3, y3, x4, y4   
+where Xi and Yi are the coordinates of corner i of the bounding box in frame N in clock-wise order.
 
 The frame number N is the N-th row in the text file.
 
+The following 
 
 ### Moving the **sequences** folder
 
