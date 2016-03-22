@@ -51,13 +51,13 @@ Usage: skcf [params]
 $./vivaTracker -m=kcf video.avi 
 ```
 
-For a complete list of of available methods check the [here]().
+For a complete list of of available methods check the [here](https://github.com/asolis/vivaTracker/wiki/List-of-available-Algorithms-and-Datasets).
 
 ### Using a folder containing a sequence of images (with tracking method kcf2) 
 ```
 $./vivaTracker -m=kcf2 /path/to/img/folder/
 ```
-For a complete list of of available methods check the [here]().
+For a complete list of of available methods check the [here](https://github.com/asolis/vivaTracker/wiki/List-of-available-Algorithms-and-Datasets).
 
 ### Using a sequence from a dataset
 
@@ -68,4 +68,4 @@ $./vivaTracker -m=opentld vot2015/ball2
 The dataset **vot2015** should be already downloaded into the **sequences** folder. Check how to build the project
 for more details about the datasets. 
 
-For a complete list of of available methods check the [here]().
+For a complete list of of available methods check the [here](https://github.com/asolis/vivaTracker/wiki/List-of-available-Algorithms-and-Datasets).
