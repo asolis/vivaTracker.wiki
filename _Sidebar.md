@@ -5,4 +5,6 @@
 * [Command Line Arguments](https://github.com/asolis/vivaTracker/wiki/Command-Line-arguments)
 * [Folder structure](https://github.com/asolis/vivaTracker/wiki/vivaTracker-Folder-Structure)
 * [Adding a Dataset](https://github.com/asolis/vivaTracker/wiki/Adding-a-Dataset)
-* Adding your tracker
+* [Adding your tracker](https://github.com/asolis/vivaTracker/wiki/Adding-a-tracker-to-the-vivaTracker-project)
+    *The NCC example
+    *The Tracker Interface
