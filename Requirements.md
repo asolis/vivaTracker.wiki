@@ -44,9 +44,9 @@ Point the **OpenCV_DIR** variable to your installed OpenCV folder containing the
 Point the **EIGEN3_INCLUDE_DIRS** variable to your installed Eigen header files folder library. 
 (e.g., "/usr/local/include/eigen3/Eigen")
 
-### Add annotated VOT datasets to your working copy
+### Add annotated datasets to your working copy
 
-Specify if you wish to download any of the [available datasets](https://github.com/asolis/vivaTracker/wiki/List-of-available-Algorithms-and-Datasets) by turning on the cmake options "download_**datasetname**". This will download and extract the annotated datasets and make them available for testing with the trackers. 
+Specify if you wish to download any of the [available datasets](https://github.com/asolis/vivaTracker/wiki/List-of-available-Algorithms-and-Datasets) by turning on the cmake options "download_**datasetname**". This will download and extract the annotated datasets and make them available for testing with the tracking methods. 
 
 (e.g., download_vot2013, download_vot2014, ....)
 
