@@ -4,6 +4,5 @@
 * [List of trackers and datasets](https://github.com/asolis/vivaTracker/wiki/List-of-available-Algorithms-and-Datasets)
 * [Command Line Arguments](https://github.com/asolis/vivaTracker/wiki/Command-Line-arguments)
 * [Folder structure](https://github.com/asolis/vivaTracker/wiki/vivaTracker-Folder-Structure)
-
 * [Adding a Dataset](https://github.com/asolis/vivaTracker/wiki/Adding-a-Dataset)
 * Adding your tracker
