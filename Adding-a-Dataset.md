@@ -1,3 +1,4 @@
+###Overview
 Annotated datasets are not part of the git repository. The datasets are stored in external servers in compressed files to facilitate download. The datasets are downloaded while configuring and generating your **vivaTracker** project. Datasets are stored in **tar.gz** format for cmake cross-platform compatibility. Once downloaded, the datasets file are compared with their md5 hash value and extracted to the **sequences** folder.
 
 A **sequences.txt** file is generated and contains the full path to the **sequences** folder in your system. This file is propagated and included into the Debug and Release folder of your built project to allow the user to store the datasets in a different path. 
