@@ -6,5 +6,8 @@
 * [Folder structure](https://github.com/asolis/vivaTracker/wiki/vivaTracker-Folder-Structure)
 * [Adding a Dataset](https://github.com/asolis/vivaTracker/wiki/Adding-a-Dataset)
 * [Adding your tracker](https://github.com/asolis/vivaTracker/wiki/Adding-a-tracker-to-the-vivaTracker-project)
-    * An example
-    * The Tracker Interface
+    * CMake Rules
+    * [The Tracker Interface](https://github.com/asolis/vivaTracker/wiki/The-Tracker-Interface)
+    * Implementing the virtual methods
+    * Integrating tracker
+    * Adding command line options to your tracker
