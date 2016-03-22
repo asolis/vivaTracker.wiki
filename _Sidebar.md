@@ -1,6 +1,6 @@
 * Home
 * Requirements
-* Licenses
+* [Licenses](https://github.com/asolis/vivaTracker/wiki/Licenses)
 * List of trackers and datasets
 * Quick Start
 * Setting up your environment
