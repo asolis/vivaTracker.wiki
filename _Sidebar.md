@@ -1,5 +1,5 @@
 * Home
-* Requirements
+* [Quick Start](https://github.com/asolis/vivaTracker/wiki/Quick-Start)
 * [Licenses](https://github.com/asolis/vivaTracker/wiki/Licenses)
 * List of trackers and datasets
 * Quick Start
