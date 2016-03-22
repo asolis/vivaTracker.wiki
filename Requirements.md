@@ -76,4 +76,5 @@ In the case of selecting to download any of the available datasets a progress ba
     Generating done
 ```
 
-Your built project is now created inside your **build** folder. 
+
+Your built project is now created inside your **build** folder. You should use the selected generator (i.e., Xcode, Visual Studio, make files, etc...) to build the **vivaTracker** executable. 
