@@ -6,5 +6,5 @@
 * [Folder structure](https://github.com/asolis/vivaTracker/wiki/vivaTracker-Folder-Structure)
 * [Adding a Dataset](https://github.com/asolis/vivaTracker/wiki/Adding-a-Dataset)
 * [Adding your tracker](https://github.com/asolis/vivaTracker/wiki/Adding-a-tracker-to-the-vivaTracker-project)
-    * The NCC example
+    * An example
     * The Tracker Interface
