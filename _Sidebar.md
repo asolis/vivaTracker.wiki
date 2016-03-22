@@ -3,7 +3,7 @@
 * [Licenses](https://github.com/asolis/vivaTracker/wiki/Licenses)
 * [List of trackers and datasets](https://github.com/asolis/vivaTracker/wiki/List-of-available-Algorithms-and-Datasets)
 * [Command Line Arguments](https://github.com/asolis/vivaTracker/wiki/Command-Line-arguments)
-* Folder structure
+* [Folder structure](https://github.com/asolis/vivaTracker/wiki/vivaTracker-Folder-Structure)
 * CMake rules
 * Adding your tracker
 * Adding your dataset
