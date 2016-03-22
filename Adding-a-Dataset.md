@@ -5,7 +5,7 @@ A **sequences.txt** file is generated and contains the full path to the **sequen
 
 Inside the **macros.txt** file you will find the dataset urls and their corresponding md5 hashes. 
 For example the **vot2013** dataset will appear as:
-```
+```CMake
 SET(vot2013  http://www.site.uottawa.ca/research/viva/datasets/tracking/vot2013.tar.gz)
 SET(md5_vot2013  7467447b0d533efcb458ab106c66497a)
 ...
@@ -19,12 +19,12 @@ Let's us assume we have a new dataset named **dataset2016** and it's compressed 
  To include the **dataset2016** in your project build. 
 
 Inside the **macros.txt** file you will need to add the two lines:
-```
+```CMake
 SET(dataset2016  http://mypublicserver.com/dataset2016.tar.gz)
 SET(md5_dataset2016  8567134b0d632eafb492ab107c69213e)
 ```
 and modify the following line by adding the new dataset variable name
-```
+```CMake
 SET(DATASETS ${vot2013} ${vot2014} ${vot2015} ${dataset2016})
 ```
 
@@ -91,7 +91,7 @@ The following is an example of the first 10 lines of a **groundtrouth.txt** file
 
 Once you compiled your **vivaTracker** project, you could execute your executable using existing or already in place sequences from datasets. For example, in a terminal you could run 
 
-```
+```bash
 ./vivaTracker vot2013/bolt
 ```
 
@@ -106,7 +106,7 @@ Each time we execute the **vivaTracker** software, it will check for a **sequenc
 
 Content of the file **sequences.txt** pointing to **/tmp/datasets/**
 
-```
+```bash
 /tmp/datasets/
 ```
 
