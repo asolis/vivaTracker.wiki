@@ -1,9 +1,9 @@
-Model free tracking datasets are not part of the repository itself. The datasets are stored in external servers in a compressed file to facilitate download. The datasets are downloaded while configuring and generating your **vivaTracker** project. Datasets are stored in **tar.gz** format for cmake cross-platform compatibility. Once downloaded, the datasets file are compared with their md5 hash value and extracted to the **sequences** folder.
+Annotated datasets are not part of the git repository. The datasets are stored in external servers in compressed files to facilitate download. The datasets are downloaded while configuring and generating your **vivaTracker** project. Datasets are stored in **tar.gz** format for cmake cross-platform compatibility. Once downloaded, the datasets file are compared with their md5 hash value and extracted to the **sequences** folder.
 
 A **sequences.txt** file is generated and contains the full path to the **sequences** folder in your system. This file is propagated and included into the Debug and Release folder of your built project to allow the user to store the datasets in a different path. 
 
 Inside the **macros.txt** file you will find the dataset urls and their corresponding md5 hashes. 
-For example the vot2013 dataset will appear as:
+For example the **vot2013** dataset will appear as:
 ```
 SET(vot2013  http://www.site.uottawa.ca/research/viva/datasets/tracking/vot2013.tar.gz)
 SET(md5_vot2013  7467447b0d533efcb458ab106c66497a)
@@ -27,7 +27,7 @@ and modify the following line by adding the new dataset variable name
 SET(DATASETS ${vot2013} ${vot2014} ${vot2015} ${dataset2016})
 ```
 
-### The datasets file structure
+### The dataset structure
 
 Each tar.gz dataset file contains a root folder with the name of the dataset and inside of it folders for each sequence belonging to the dataset. Inside the sequence folders we could optionally create a ""groundtruth.txt"" file annotating the sequence.  
 
@@ -72,7 +72,32 @@ where Xi and Yi are the coordinates of corner i of the bounding box in frame N i
 
 The frame number N is the N-th row in the text file.
 
-The following 
+The following is an example of the first 10 lines of a **groundtrouth.txt** file corresponding to the first 10 frames.
+```
+154.00,94.00,18.00,48.00
+153.00,92.00,18.00,48.00
+153.00,90.00,19.00,49.00
+152.00,89.00,19.00,50.00
+152.00,87.00,20.00,51.00
+151.00,86.00,20.00,52.00
+151.00,84.00,21.00,53.00
+151.00,83.00,22.00,54.00
+153.00,83.00,22.00,54.00
+153.00,82.00,22.00,54.00
+```
+
+### Using your algorithm with a sequence from an installed dataset
+
+Once you compiled your **vivaTracker** project, you could execute your executable using existing or already in place sequences from datasets. For example, in a terminal you could run 
+
+```
+./vivaTracker vot2013/bolt
+```
+
+the software will look inside the **sequences** folder for a dataset named **vot2103** and sequence **bolt**, if the groundtruth.txt file is found inside that folder it will be displayed while executing the tracker. 
+
+For more details about command line arguments please refer to the [command line arguments]() documentation
+
 
 ### Moving the **sequences** folder
 
