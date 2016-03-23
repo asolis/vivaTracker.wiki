@@ -15,7 +15,9 @@ First, we need to include our header file containing the **NCCTracker** to the *
 ...
 ```
 
-Then, we should modify the following method inside **factories.cpp** file by adding the options to create a instance of a **NCCTracker**. This method is called by the **vivaTracker** project to create instances of the specified **method** (e.g., skcf, ncc, kcf, opentld, etc..).
+Then, we should modify the **createTracker** method inside **factories.cpp** file by adding the options to create an instance of **NCCTracker**. 
+
+This method is called by the **vivaTracker** project from the command line to create instances of the specified **method** (e.g., skcf, ncc, kcf, opentld, etc..).
 
 >>Note: the method name should be the same of the folder containing the created tracker in the Step 1. In our example of NCCTracker the folder is ncc.
 
@@ -25,7 +27,7 @@ Then, we should modify the following method inside **factories.cpp** file by add
   {
     Ptr<Tracker> tracker;
     ...
-    if (method == "ncc")
+    if (method == "ncc") // if the selected method is ncc, we should return a pointer to NCCTracker
     {
         //Default command line options for the new tracker
         const String keys =
@@ -59,5 +61,4 @@ For example:
 ```bash
 ./vivaTracker -m=ncc vot2013/bolt 
 ```
-
 
