@@ -1,6 +1,6 @@
 ### Step 2: Implement Your Tracker
 
-To create a new tracker you need to inherit the Tracker interface defined in **tracker.h** and implement its 4 virtual methods. For more details about the Tracker Interface follow this [link]()
+To create a new tracker you need to inherit the Tracker interface defined in **tracker.h** and implement its 4 virtual methods. For more details about the Tracker Interface follow this [link](https://github.com/asolis/vivaTracker/wiki/The-Tracker-Interface)
 
 ```C++
 void virtual getTrackedArea(vector<Point2f> &pts) = 0;
