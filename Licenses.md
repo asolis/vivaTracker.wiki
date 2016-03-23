@@ -4,4 +4,4 @@ Each tracking method available under this project has their own license agreemen
 
 ### Adding Tracking methods or components to the software
 
-Each algorithm **x** or software **y** component that forms the vivaTracker project has its own **x.license** and **y.license** text file describing the user agreement and license info about itself. 
+Each algorithm **x** or software component **y** that forms the vivaTracker project has its own **x.license** and **y.license** text file describing the user agreement and license info about itself. 
