@@ -37,4 +37,4 @@ Finally, we will add the headers and source code files for our implementation to
 
 Configure and generate the **vivaTracker** project again to include and link the new **ncc** library/tracker to the **vivaTracker** project. Details of how configure and generate the project could be found [here](https://github.com/asolis/vivaTracker/wiki/Quick-Start#CMake). 
 
-After succeeding the first step, we should continue with the [tracker implementation](). 
+After succeeding the first step, we should continue with the [tracker implementation](https://github.com/asolis/vivaTracker/wiki/Implement-your-tracker). 
