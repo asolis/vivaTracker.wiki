@@ -46,20 +46,20 @@ Usage: skcf [params]
 		correlation type: g(gaussian), p(polynomial), l(linear)
 ```
 
-#### Using a video file (with tracking method kcf)
+##### Using a video file (with tracking method kcf)
 ```
 $./vivaTracker -m=kcf video.avi 
 ```
 
 For a complete list of of available methods check the [here](https://github.com/asolis/vivaTracker/wiki/List-of-available-Algorithms-and-Datasets).
 
-#### Using a folder containing a sequence of images (with tracking method kcf2) 
+##### Using a folder containing a sequence of images (with tracking method kcf2) 
 ```
 $./vivaTracker -m=kcf2 /path/to/img/folder/
 ```
 For a complete list of of available methods check the [here](https://github.com/asolis/vivaTracker/wiki/List-of-available-Algorithms-and-Datasets).
 
-#### Using a sequence from a dataset
+##### Using a sequence from a dataset
 
 If we would like to run the opentld method with the sequence **ball2** from dataset **vot2015**
 ```
