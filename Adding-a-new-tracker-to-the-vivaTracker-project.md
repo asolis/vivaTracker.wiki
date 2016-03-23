@@ -1,0 +1,1 @@
+To explain the process of adding a new tracker implementation to the **vivaTracker** project we will be following 
