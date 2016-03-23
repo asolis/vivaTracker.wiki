@@ -1,7 +1,7 @@
 ### Name
-    **vivaTracker**   executes a tracking method using a video sequence and outputs the results
+    vivaTracker   executes a tracking method using a video sequence and outputs the results
 ### Synopsis 
-    **vivaTracker** [-h] [-m=value] [-o filename | -o folder] [-p] sequence
+    vivaTracker [-h] [-m=value] [-o filename | -o folder] [-p] sequence
 ### Description
 Execute the tracking method specified with the option -m over the video **sequence**. If no method is specified the default one will be the **skcf** algorithm. 
 The sequence could be a video file, a folder containing a list of alphabetically ordered images, a dataset sequence (e.g., vot2013/bolt) or url pointing to a video. If a file containing the ground truth is found under the same folder of the sequence, the output will display the tracking annotations and initially the tracker with the initial selection only. If no ground truth is found the user will be able to select a rectangular region to track in the video with two clicks (i.e., first click defines the top left corner and second click the bottom right corner). The 'SPACE' keyboard can be used to pause/play the current sequence. An optional output file can be specified to store the results in a video or image sequence. 
