@@ -50,5 +50,48 @@ Configure and generate the **vivaTracker** project again to include and link the
 
 ### Step 2: Implement Your Tracker
 
+To create a new tracker you need to inherit the Tracker interface defined in **tracker.h** and implement its 4 virtual methods. For more details about the Tracker Interface follow this [link]()
+
+```C++
+void virtual getTrackedArea(vector<Point2f> &pts) = 0;
+void virtual initialize(const cv::Mat &image,
+                          const cv::Rect &rect) = 0;
+void virtual processFrame(const cv::Mat &image) = 0;
+string virtual getDescription() { return "default";};
+```
+
+To accomplish this, we will declare our **NCCTracker** inside the **ncc.h** file. 
+
+##### ncc.h file contents:
+```C++
+#ifndef __VivaTracker__ncc__
+#define __VivaTracker__ncc__
+
+//Necessary headers for implementing the new Tracker
+#include "tracker.h"
+
+//Create your new Tracker class and public inherits from Tracker 
+//defined in the "tracker.h" header file
+class NCCTracker :	public Tracker
+{
+public:
+    
+    //Inherited methods from the Tracker Interface
+    virtual void initialize(const cv::Mat &img, const cv::Rect &rect);
+    virtual void processFrame(const cv::Mat &img);
+    virtual void getTrackedArea(vector<Point2f> &pts);
+    virtual string getDescription();
+    
+private:
+    // Private members of my NCCTracker implementation
+    cv::Point2f p_position;
+    cv::Size p_size;
+    float p_window;
+    cv::Mat p_template;
+};
+
+
+#endif
+```
 
 
