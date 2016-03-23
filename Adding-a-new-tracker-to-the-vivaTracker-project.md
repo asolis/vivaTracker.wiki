@@ -7,7 +7,6 @@ Before continuing with this documentation make sure to understand the project's 
 The process of including a new tracker into the **vivaTracker** project is very simple. Only three steps are necessary to include a tracking method into this project: 
   
 1. [Folder organization and cmake rules](https://github.com/asolis/vivaTracker/wiki/Create-the-tracker-files)
-2. [Inherit and implement the Tracker Interface]()
+2. [Inherit and implement the Tracker Interface](https://github.com/asolis/vivaTracker/wiki/Implement-your-tracker)
 3. [Define the creation rules and command line options of the new implementation]()
-
 
