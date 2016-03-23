@@ -1,1 +1,9 @@
-To explain the process of adding a new tracker implementation to the **vivaTracker** project we will be following 
+### Overview
+
+The process of including a new tracker into the **vivaTracker** project is very simple. Only three steps are necessary to include a tracking method into this project:
+1. Folder organization and cmake rules
+2. Inherit and implement the Tracker Interface
+3. Define the creation rules and command line options of the new implementation. 
+
+
+To explain this three step process we will describe the process of including the NCC "Normalized Cross-Correlation Tracker implementation. 
