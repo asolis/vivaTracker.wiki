@@ -8,5 +8,5 @@ The process of including a new tracker into the **vivaTracker** project is very 
   
 1. [Folder organization and cmake rules](https://github.com/asolis/vivaTracker/wiki/Create-the-tracker-files)
 2. [Inherit and implement the Tracker Interface](https://github.com/asolis/vivaTracker/wiki/Implement-your-tracker)
-3. [Define the creation rules and command line options of the new implementation]()
+3. [Tracker Factory and Command Line Options for the new tracker]()
 
