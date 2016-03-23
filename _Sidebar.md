@@ -7,7 +7,7 @@
 * [Guidelines](https://github.com/asolis/vivaTracker/wiki/Guidelines)
 * [Adding a Dataset](https://github.com/asolis/vivaTracker/wiki/Adding-a-Dataset)
 * [Adding your tracker](https://github.com/asolis/vivaTracker/wiki/Adding-a-new-tracker-to-the-vivaTracker-project)
-    * [Create tracker files](https://github.com/asolis/vivaTracker/wiki/Create-the-tracker-files)
+    * [Step 1](https://github.com/asolis/vivaTracker/wiki/Create-the-tracker-files)
     * [The Tracker Interface](https://github.com/asolis/vivaTracker/wiki/The-Tracker-Interface)
     * Implementing the tracker
     * Integrating tracker
