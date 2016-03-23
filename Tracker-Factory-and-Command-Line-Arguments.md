@@ -7,13 +7,11 @@ First, we need to include our header file containing the **NCCTracker** to the *
 ##### contents of factories.h file:
 ```C++
 ...
-#include "tracking_process.h"
 #include "skcfdcf.h"
 #include "kcftracker.hpp"
 #include "kcf.h"
 #include "opentld.h"
-#include "STRUCKtracker.h"
-#include "ncc.h"            <-- Add a new include with your trackers NCCTracker declaration. 
+#include "ncc.h"            <-- Add a new include containing the NCCTracker declaration. 
 ...
 ```
 
