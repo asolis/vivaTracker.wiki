@@ -25,7 +25,7 @@ The **vivaTracker** project contains the following files and structure:
 ```
 
 
-### Nomenclature 
+### Guidelines 
 
 1. Dataset and sequences folder names should be in CamelCase staring with lowercase. 
 2. Dataset and sequences should not be stored under this repository, an external server should be used to storage them.
