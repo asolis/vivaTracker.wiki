@@ -3,7 +3,7 @@
 
 Inside the **trackers** folders we will create a **ncc** folder. The **vivaTracker** cmake rules will search for all folders inside the **trackers** and load the new implementation as a new dynamic library to the project. The name of the library will be defined by the folder's name. 
 
-Our tree structure should be like this now
+Our folder structure should be like this now
 ```
 /
   trackers/
@@ -35,7 +35,7 @@ ADD_LIBRARY("${CURR_DIR_NAME}"  ${files})
 
 Finally, we will add the headers and source code files for our implementation to the same **ncc** folder. In this example we will be using only two files: "ncc.h" and "ncc.cpp" but there is no restriction in the amount of files you could insert. 
 
-Final tree structure should look like this
+Final folder structure should look like this
 ```
 /
   trackers/
@@ -49,6 +49,10 @@ Final tree structure should look like this
    vivalib/
    ...
 ```
+
+
+
+
 
 Configure and generate the **vivaTracker** project again to include and link the new **ncc** library/tracker to the **vivaTracker** project. Details of how configure and generate the project could be found [here](https://github.com/asolis/vivaTracker/wiki/Quick-Start#CMake). 
 
