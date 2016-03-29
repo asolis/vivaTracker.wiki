@@ -26,7 +26,7 @@
 [Andres Solis Montero](http://www.solism.ca)   
 
 > <b>License</b>:   
-BSD 3-Clause License  
+GNU General Public License v3 (GPL-3)
 
 > <b>References</b>:  
 [1] Andres Solis Montero, Jochen Lang, and Robert Laganiere, ["Scalable Kernel Correlation Filter With Sparse Feature Integration"](http://www.cv-foundation.org/openaccess/content_iccv_2015_workshops/w14/html/Montero_Scalable_Kernel_Correlation_ICCV_2015_paper.html), The IEEE International Conference on Computer Vision (ICCV) Workshops, 2015.  
@@ -85,7 +85,7 @@ Tomas Vojir
 Georg Nebehay
 
 > <b>License</b>:   
->GNU General Public License  
+>GNU General Public License v3 (GPL-3)
 
 > <b>References</b>:  
 [4] Georg Nebehay,  ["Robust Object Tracking Based on Tracking-Learning-Detection"](http://www.gnebehay.com/publications/master_thesis/master_thesis.pdf), Fakultät für Informatik der Technischen Universität Wien, 2012.
