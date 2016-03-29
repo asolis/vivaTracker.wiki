@@ -6,6 +6,7 @@ The **vivaTracker** project contains the following files and structure:
 /                   - vivaTracker root folder
  CMakeList.txt      - Cmake rules to create the vivaTracker project
  macro.txt          - Cmake macros to download and extract tracking datasets
+ precomp.h.in       - Cmake configuration file to defining tracking macros 
  sequences.txt      - File containing the full path to the **sequences** folder
  main.cpp           - Program staring point
  README.md          - Readme file
@@ -23,5 +24,4 @@ The **vivaTracker** project contains the following files and structure:
      struck/        - Folder containing Struck tracking method files
      ...
 ```
-
 
