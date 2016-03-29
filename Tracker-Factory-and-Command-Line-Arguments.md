@@ -7,11 +7,9 @@ First, we need to include our header file containing the **NCCTracker** to the *
 ##### contents of factories.h file:
 ```C++
 ...
-#include "skcfdcf.h"
-#include "kcftracker.hpp"
-#include "kcf.h"
-#include "opentld.h"
-#include "ncc.h"            <-- Add a new include containing the NCCTracker declaration. 
+#ifdef WITH_NCC   <-- Add a new include containing the NCCTracker declaration if WITH_NCC is defined. 
+#include "ncc.h"
+#endif            
 ...
 ```
 
@@ -61,4 +59,3 @@ For example:
 ```bash
 ./vivaTracker -m=ncc vot2013/bolt 
 ```
-
