@@ -39,7 +39,7 @@ Then we append a cmake macro for our **NCC** implementation to  the **precomp.h.
 ```
 #cmakedefine WITH_NCC
 ```
->> Note: WITH_NCC (All uppercase)
+>> Note: WITH_NCC: NCC is the same folder name but all in uppercase.
 
 
 
