@@ -55,7 +55,7 @@ This method is called by the **vivaTracker** project from the command line to cr
 ``` 
 
 
-Finally, our tracker is already in place and can be used in any of the specified sequences. 
+Finally, our tracker is already in place and can be used with any sequence. 
 For example:
 
 ```bash
