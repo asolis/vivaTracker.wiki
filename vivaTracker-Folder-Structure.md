@@ -10,8 +10,6 @@ The **vivaTracker** project contains the following files and structure:
  sequences.txt      - File containing the full path to the **sequences** folder
  main.cpp           - Program staring point
  README.md          - Readme file
- doc/               - Doxygen generated documentation
-     trackerlib/    - Doxygen documentation for trackerlib
  license/           - Folder containing license agreements for each tracker/component
      skcf.license   - license for **skcf**
      ...
