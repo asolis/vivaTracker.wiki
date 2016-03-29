@@ -25,6 +25,7 @@ This method is called by the **vivaTracker** project from the command line to cr
   {
     Ptr<Tracker> tracker;
     ...
+#ifdef WITH_NCC
     if (method == "ncc") // if the selected method is ncc, we should return a pointer to NCCTracker
     {
         //Default command line options for the new tracker
@@ -48,6 +49,7 @@ This method is called by the **vivaTracker** project from the command line to cr
             return Ptr<Tracker>();
         }
     }
+#endif
     ...
 }
 ``` 
