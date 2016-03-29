@@ -33,6 +33,16 @@ ADD_LIBRARY("${CURR_DIR_NAME}"  ${files})
 
 >> Note that the new file content doesn't contain any specific details about the **ncc** name. It's an abstract template and should be used as the starting point to add any new tracker. 
 
+
+Then we append a cmake macro for our **NCC** implementation to  the **precomp.h.in** file in the root folder 
+
+```
+#cmakedefine WITH_NCC
+```
+>> Note: WITH_NCC (All uppercase)
+
+
+
 Finally, we will add the headers and source code files for our implementation to the same **ncc** folder. In this example we will be using only two files: "ncc.h" and "ncc.cpp" but there is no restriction in the amount of files you could insert. 
 
 Final folder structure should look like this
