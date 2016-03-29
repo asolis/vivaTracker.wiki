@@ -35,6 +35,21 @@ ADD_LIBRARY("${CURR_DIR_NAME}"  ${files})
 
 Finally, we will add the headers and source code files for our implementation to the same **ncc** folder. In this example we will be using only two files: "ncc.h" and "ncc.cpp" but there is no restriction in the amount of files you could insert. 
 
+Final tree structure should look like this
+```
+/
+  trackers/
+        ncc/   (<- new created folder)
+            ncc.h
+            ncc.cpp
+            CMakeList.txt
+   sequences/
+   license/
+   trackerlib/
+   vivalib/
+   ...
+```
+
 Configure and generate the **vivaTracker** project again to include and link the new **ncc** library/tracker to the **vivaTracker** project. Details of how configure and generate the project could be found [here](https://github.com/asolis/vivaTracker/wiki/Quick-Start#CMake). 
 
 After succeeding the first step, we should continue with the [Step 2](https://github.com/asolis/vivaTracker/wiki/Implement-your-tracker). 
