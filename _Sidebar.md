@@ -5,6 +5,7 @@
 * [Command Line Arguments](https://github.com/asolis/vivaTracker/wiki/Command-Line-arguments)
 * [Folder structure](https://github.com/asolis/vivaTracker/wiki/vivaTracker-Folder-Structure)
 * [Guidelines](https://github.com/asolis/vivaTracker/wiki/Guidelines)
+* [UML Class Diagram](https://github.com/asolis/vivaTracker/wiki/UML-Class-Diagram)
 * [Adding a Dataset](https://github.com/asolis/vivaTracker/wiki/Adding-a-Dataset)
 * [Adding your tracker](https://github.com/asolis/vivaTracker/wiki/Adding-a-new-tracker-to-the-vivaTracker-project)
     * [Step 1](https://github.com/asolis/vivaTracker/wiki/Create-the-tracker-files)
