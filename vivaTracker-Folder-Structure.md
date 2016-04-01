@@ -10,6 +10,7 @@ The **vivaTracker** project contains the following files and structure:
  sequences.txt      - File containing the full path to the **sequences** folder
  main.cpp           - Program staring point
  README.md          - Readme file
+ plot.py            - Python 2.7 script to compare vivaTracker output to sequence ground truth
  license/           - Folder containing license agreements for each tracker/component
      skcf.license   - license for **skcf**
      ...
