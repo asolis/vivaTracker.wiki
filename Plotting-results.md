@@ -31,6 +31,7 @@ $./plot.py vot2014/car skcf.txt ncc.txt kcf.txt opentld.txt struck.txt --plot=su
 >> plot.py [-h] [--plot={accuracy|precision|success}] [--save] ground-truth [outputs ...]
 
 The first file will be considered the ground-truth and the following will be plotted according to the first one. 
+
 1. ground-truth: could be the name of existing sequence in a dataset e.g., vot2014/car  or path to a file
 2. outputs: a list of path to files 
 3. -h: prints help
