@@ -50,7 +50,11 @@ Specify if you wish to download any of the [available datasets](https://github.c
 
 (e.g., download_vot2013, download_vot2014, ....)
 
+### Add tracker implementations to your project
 
+The CMake rules will look inside the trackers folder searching for possible tracking implementations. 
+For each found tracker an option **WITH_{TRACKER_NAME}** will be available for integration (i.e., **WITH_SKCF**, **WITH_NCC**). The **TRACKER_NAME** will be the folder name all in uppercase. Before generating your code, you should select all the tracking algorithms that you will like to include in the final project.
+The 
 
 ### Generating the project
 
