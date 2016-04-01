@@ -82,6 +82,10 @@ we could run the following line
 ```
 $./vivaTracker -m=skcf vot2015/ball2 -o=skcf.txt
 ```
+The **skcf.txt** file will contain a line for each video frame in the sequence with the following data:
+>> x1, y1, x2, y2, x3, y3, x4, y4
+where (x1,y1), (x2,y2), (x3,y3) and (x4,y4) are the four corner coordinates of the tracking area in clock-wise order. 
+
 If we would like just to run the algorithm and do NOT display the output window, we could add the **-n** option
 ```
 $./vivaTracker -m=skcf vot2015/ball2 -o=skcf.txt -n
