@@ -1,5 +1,7 @@
 To facilitate the evaluation and comparison of different trackers, we have included a python script **plot.py** that takes the ground truth of a sequence and the output of different algorithms and create different plots to analyze the outcome of each algorithm. 
 
+>>NOTE: The script plot.py will be automatically copied by CMake to the Debug and Release folder with the vivaTracker executable
+
 
 For example, let's assume we execute and save the output of the following trackers: sKCF, KCF, NCC, OpenTLD, and Struck using the vot2014/car sequence. We will create a .txt file for each algorithm. 
 
