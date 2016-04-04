@@ -12,7 +12,7 @@ For example the **vot2013** dataset will appear as:
 SET(vot2013  http://www.site.uottawa.ca/research/viva/datasets/tracking/vot2013.tar.gz)
 SET(md5_vot2013  7467447b0d533efcb458ab106c66497a)
 ...
-SET(DATASETS ${vot2013} ${vot2014} ${vot2015})
+SET(_DATASETS vot2013 vot2014 vot2015)
 ```
 
 ### Adding a Dataset from URL
@@ -28,7 +28,7 @@ SET(md5_dataset2016  8567134b0d632eafb492ab107c69213e)
 ```
 and modify the following line by adding the new dataset variable name
 ```CMake
-SET(DATASETS ${vot2013} ${vot2014} ${vot2015} ${dataset2016})
+SET(_DATASETS vot2013 vot2014 vot2015 dataset2016)
 ```
 
 ### The dataset structure
