@@ -105,7 +105,7 @@ For more details about command line arguments please refer to the [command line 
 
 ### Moving the **sequences** folder
 
-Each time we execute the **vivaTracker** software, it will check for a **sequences.txt** file in the current working directory. This file contains the full path to the folder with the available datasets. If the user wish to move the sequences folder to a particular path (e.g., /tmp/datasets/), just need to make sure the contains the full path of the folder containing the datasets. 
+Each time we execute the **vivaTracker** software, it will check for a **sequences.txt** file in the current working directory. This file contains the full path to the folder with the available datasets. If the user wish to move the sequences folder to a particular path (e.g., /tmp/datasets/), just need to make sure the file contains the full path to the folder containing the datasets. 
 
 Content of the file **sequences.txt** pointing to **/tmp/datasets/**
 
