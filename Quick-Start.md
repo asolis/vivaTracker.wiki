@@ -82,3 +82,12 @@ In the case of selecting to download any of the available datasets a progress ba
 
 
 Your built project is now created inside your **build** folder. You should use the selected generator (i.e., Xcode, Visual Studio, make files, etc...) to build the **vivaTracker** executable. 
+
+
+
+###  IDE details:
+
+Visual Studio: 
+1. Select **vivaTracker** as your StartUp project. 
+2. Open Project > Properties > Configuration Properties > Debugging.
+3. The Working Directory entry would be $(ProjectDir) by default. Change it to $(SolutionDir)$(Configuration)\
