@@ -4,7 +4,7 @@
     vivaTracker [-h] [-m=method] [-o outputfile] [-n] [-g=ground-truth] [-v filename | -v folder] [-p] sequence
 ### Description
 Execute the tracking method specified with the option -m over the video **sequence**. If no method is specified the default one will be the **skcf** algorithm. 
-The sequence could be a video file, a folder containing images, a dataset sequence (e.g., vot2013/bolt) or url pointing to a video (e.g., http://urltoyourvideo.com/video.mov). If there is a file containing the ground truth under the same folder of the sequence (i.e., file with the filename "groundtruth.txt"), the **vivaTracker** executable will output the ground truth along the trackers output. The existing ground truth will be used to initialize the tracker for the first frame. If no ground truth is found the user will be able to select a rectangular region to track in the video with two clicks (i.e., first click defines the top left corner and second click the bottom right corner). The 'SPACE' key in your keyboard can be used to pause/play the current sequence, allowing a better selection of the target. Optional outputs can be specified to store the visual results in a video or image sequence (i.e., **-v**). 
+The sequence could be a video file, a folder containing images, a dataset sequence (e.g., vot2013/bolt or vot2013\bolt in windows) or url pointing to a video (e.g., http://urltoyourvideo.com/video.mov). If there is a file containing the ground truth under the same folder of the sequence (i.e., file with the filename "groundtruth.txt"), the **vivaTracker** executable will output the ground truth along the trackers output. The existing ground truth will be used to initialize the tracker for the first frame. If no ground truth is found the user will be able to select a rectangular region to track in the video with two clicks (i.e., first click defines the top left corner and second click the bottom right corner). The 'SPACE' key in your keyboard can be used to pause/play the current sequence, allowing a better selection of the target. Optional outputs can be specified to store the visual results in a video or image sequence (i.e., **-v**). 
 
 The following options are available:
 ```
@@ -68,16 +68,24 @@ For a complete list of of available methods check the [here](https://github.com/
 ##### Using a sequence from a dataset
 
 If we would like to run the opentld method with the sequence **ball2** from dataset **vot2015**
+
+Mac / Unix
 ```
 $./vivaTracker -m=opentld vot2015/ball2
 ```
+Windows
+
+```
+vivaTracker.exe -m=opentld vot2015\ball2
+```
+
 The dataset **vot2015** should be already downloaded into the **sequences** folder. Check how to build the project
 for more details about the datasets. 
 
 
 ##### Outputting the tracking results for a sequence
 
-If we would like to run a tracker algorithm over a sequence and gather the annotated tracking areas for each frame.
+If we would like to run a tracker algorithm over a sequence (e.g., vot2015/ball2 or vot2015/ball2 in Windows) and gather the annotated tracking areas for each frame.
 we could run the following line
 ```
 $./vivaTracker -m=skcf vot2015/ball2 -o=skcf.txt
