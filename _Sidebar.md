@@ -9,7 +9,7 @@
 * [Adding a Dataset](https://github.com/asolis/vivaTracker/wiki/Adding-a-Dataset)
 * [Adding your tracker](https://github.com/asolis/vivaTracker/wiki/Adding-a-new-tracker-to-the-vivaTracker-project)
     * [Step 1](https://github.com/asolis/vivaTracker/wiki/Create-the-tracker-files)
-        * [CMakeList.txt file](https://)
+        * [CMakeList.txt file](https://github.com/asolis/vivaTracker/wiki/CMakeLists.txt)
     * [Step 2](https://github.com/asolis/vivaTracker/wiki/Implement-your-tracker)
         * [The Tracker Interface](https://github.com/asolis/vivaTracker/wiki/The-Tracker-Interface)
     * [Step 3](https://github.com/asolis/vivaTracker/wiki/Tracker-Factory-and-Command-Line-Arguments)
