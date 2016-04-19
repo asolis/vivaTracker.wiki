@@ -93,5 +93,5 @@ Your built project is now created inside your **build** folder. You should use t
 3. The Working Directory entry would be $(ProjectDir) by default. Change it to $(SolutionDir)$(Configuration)\    
 
 
-#####Make file
+#####Make files
 1. After compiling program using the make. Move the **vivaTracker** executable to the Debug or Release folder before executing it. 
