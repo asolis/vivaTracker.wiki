@@ -28,3 +28,10 @@ Software Architecture Overview
 ## Supported Platforms
 Mac, Linux, Windows
 
+## Acknowledgement
+
+This project was supported by the [VIVALab, University of Ottawa](http://www.site.uottawa.ca/research/viva/). 
+
+## Licensing 
+
+Licensing information can be found inside the **license** folder for each of the project component and trackers. 
